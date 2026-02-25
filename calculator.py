@@ -14,8 +14,11 @@ def multiply(a, b):
 
 def divide(a, b):
     """两数相除"""
+    if b == 0:
+        raise ValueError("除数不能为零")
     return a / b
 
 def power(a, b):
     """幂运算"""
     return a ** b
+
