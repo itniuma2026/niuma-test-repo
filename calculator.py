@@ -1,3 +1,5 @@
+    if y == 0:
+        raise ValueError("Cannot divide by zero!")
 """简单计算器模块"""
 
 def add(a, b):
